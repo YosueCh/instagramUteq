@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayuda | UTEQGram</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#3f51b5" />
+    <link rel="icon" href="/src/images/icons/icon-192.png" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/material-design-lite/1.3.0/material.indigo-pink.min.css" />
+    <link rel="stylesheet" href="/src/css/app.css" />
+    <link rel="stylesheet" href="/src/css/help.css" />
+  </head>
+  <body>
+    <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
+      <header class="mdl-layout__header">
+        <div class="mdl-layout__header-row">
+          <span class="mdl-layout-title">UTEQGram</span>
+          <div class="mdl-layout-spacer"></div>
+          <nav class="mdl-navigation mdl-layout--large-screen-only">
+            <a class="mdl-navigation__link" href="/">Feed</a>
+            <a class="mdl-navigation__link" href="/help/">Ayuda</a>
+            <a class="mdl-navigation__link" href="/api/resumen">Resumen (servidor)</a>
+          </nav>
+        </div>
+      </header>
+      <div class="mdl-layout__drawer">
+        <span class="mdl-layout-title">UTEQGram</span>
+        <nav class="mdl-navigation">
+          <a class="mdl-navigation__link" href="/">Feed</a>
+          <a class="mdl-navigation__link" href="/help/">Ayuda</a>
+          <a class="mdl-navigation__link" href="/api/resumen">Resumen (servidor)</a>
+        </nav>
+      </div>
+      <main class="mdl-layout__content">
+        <div class="page-content help-content">
+          <h4>Ayuda</h4>
+          <h6>¿Cómo publico un momento?</h6>
+          <p>En el Feed pulsa el botón <b>+</b>, escribe un título y una ubicación y pulsa <b>Postear</b>.</p>
+          <h6>¿Y si no tengo internet?</h6>
+          <p>La publicación se guarda en el dispositivo (IndexedDB) y se envía automáticamente al servidor (Supabase) cuando vuelve la conexión, mediante Background Sync.</p>
+          <h6>¿Cómo instalo la app?</h6>
+          <p>Pulsa el botón <b>+</b> en un navegador compatible y acepta la ventana de instalación, o usa la opción “Instalar aplicación” del navegador.</p>
+          <p><a class="mdl-button mdl-button--colored mdl-button--raised" href="/">Volver al Feed</a></p>
+        </div>
+      </main>
+    </div>
+    <script src="/src/js/material.min.js"></script>
+    <script src="/src/js/app.js"></script>
+  </body>
+</html>
