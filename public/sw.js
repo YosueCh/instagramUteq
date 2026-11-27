@@ -4,8 +4,8 @@ importScripts("/src/js/utility.js");
 var SUPABASE_KEY =
   "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhzY3BvdXJiandwcnZ2dHJscW9nIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTI3MDcyMzIsImV4cCI6MjEwODI4MzIzMn0.6hh5Nom86yg7ytf7iYeygiZjA0xlCHUTIUP9OfVuHKo";
 
-var CACHE_STATIC_NAME = "static-v11";
-var CACHE_DYNAMIC_NAME = "dynamic-v11";
+var CACHE_STATIC_NAME = "static-v12";
+var CACHE_DYNAMIC_NAME = "dynamic-v12";
 var STATIC_FILES = [
   "/",
   "/index.html",
