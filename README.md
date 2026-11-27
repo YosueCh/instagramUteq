@@ -15,4 +15,4 @@ npm start        # http://localhost:8080
 ```
 npx vercel --prod
 ```
-URL publicada: https://instagram-ten-pearl.vercel.app  ·  Documento: `docs/Evaluacion2_Despliegue_UTEQGram.docx`
+Repositorio: https://github.com/YosueCh/instagramUteq  ·  URL publicada: https://instagram-ten-pearl.vercel.app  ·  Documento: `docs/Evaluacion2_Despliegue_UTEQGram.docx`
