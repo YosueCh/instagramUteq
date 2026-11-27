@@ -4,8 +4,8 @@ importScripts("/src/js/utility.js");
 var SUPABASE_KEY =
   "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhzY3BvdXJiandwcnZ2dHJscW9nIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTI3MDcyMzIsImV4cCI6MjEwODI4MzIzMn0.6hh5Nom86yg7ytf7iYeygiZjA0xlCHUTIUP9OfVuHKo";
 
-var CACHE_STATIC_NAME = "static-v10";
-var CACHE_DYNAMIC_NAME = "dynamic-v10";
+var CACHE_STATIC_NAME = "static-v11";
+var CACHE_DYNAMIC_NAME = "dynamic-v11";
 var STATIC_FILES = [
   "/",
   "/index.html",
@@ -28,6 +28,7 @@ var STATIC_FILES = [
 ];
 
 self.addEventListener("install", function (event) {
+  self.skipWaiting();
   console.log("[Service Worker] Installing Service Worker ...", event);
   event.waitUntil(
     caches.open(CACHE_STATIC_NAME).then(function (cache) {
@@ -91,7 +92,12 @@ self.addEventListener("fetch", function (event) {
   } else if (isInArray(event.request.url, STATIC_FILES)) {
     event.respondWith(
       caches.match(event.request).then(function (response) {
-        return response || fetch(event.request);
+        return (
+          response ||
+          fetch(event.request).catch(function () {
+            return caches.match("/offline.html");
+          })
+        );
       }),
     );
   } else {
